@@ -9,7 +9,7 @@ Here, we list several major functionalities:
 LDA
 * Train and test using collapsed Gibbs sampling
 * Slice sampling for hyper-parameter tuning ([FG-M-7](https://github.com/PuzaTech/Fugue/issues/57))
-* Optimization for hyper-parameter tuning [3] ([FG-M-1](https://github.com/PuzaTech/Fugue/issues/2))
+* Optimization for hyper-parameter tuning ([FG-M-1](https://github.com/PuzaTech/Fugue/issues/2)) [3]
 
 **Utilities**
 * Log-space sampling for Multinomial distribution ([FG-M-2](https://github.com/PuzaTech/Fugue/issues/54))
