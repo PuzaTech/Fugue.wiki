@@ -1,0 +1,1 @@
+For vanilla collapsed Gibbs sampling for LDA, it seems that the algorithm is so straightforward and there should not be any performance issues there. However, by choosing different methods, there is still noticeable difference in their performances.
