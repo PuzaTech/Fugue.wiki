@@ -13,7 +13,6 @@ LDA
 
 **Utilities**
 * Log-space sampling for Multinomial distribution ([FG-M-2](https://github.com/PuzaTech/Fugue/issues/54))
-* Fast random number generation ([FG-M-3](https://github.com/PuzaTech/Fugue/issues/7))
 * Multinomial tests ([FG-M-4](https://github.com/PuzaTech/Fugue/issues/55))
 
 # References
