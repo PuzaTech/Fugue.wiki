@@ -11,7 +11,7 @@ Here, we list several major functionalities:
 
 LDA
 * Train and test using collapsed Gibbs sampling
-* Using "Estimate theta" method for computing perplexity in test documents. [Section 5 of 6]
+* Using "Estimate theta" method for computing perplexity in test documents. ([FG-M-6](https://github.com/PuzaTech/Fugue/issues/64)] [Section 5 of 6]
 * Slice sampling for hyper-parameter tuning ([FG-M-7](https://github.com/PuzaTech/Fugue/issues/57)) [4,5]
 * Optimization for hyper-parameter tuning ([FG-M-1](https://github.com/PuzaTech/Fugue/issues/2)) [3]
 
