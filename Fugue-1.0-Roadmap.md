@@ -8,7 +8,7 @@ Here, we list several major functionalities:
 
 LDA
 * Train and test using collapsed Gibbs sampling
-* Slice sampling for hyper-parameter tuning ([FG-M-7](https://github.com/PuzaTech/Fugue/issues/57))
+* Slice sampling for hyper-parameter tuning ([FG-M-7](https://github.com/PuzaTech/Fugue/issues/57)) [4,5]
 * Optimization for hyper-parameter tuning ([FG-M-1](https://github.com/PuzaTech/Fugue/issues/2)) [3]
 
 **Utilities**
@@ -19,3 +19,5 @@ LDA
 1. Blei, David M.; Ng, Andrew Y.; Jordan, Michael I (January 2003). Lafferty, John, ed. "**Latent Dirichlet Allocation**". Journal of Machine Learning Research 3 (4–5): pp. 993–1022.
 2. Griffiths, Thomas L.; Steyvers, Mark (April 6, 2004). "**Finding scientific topics**". Proceedings of the National Academy of Sciences 101 (Suppl. 1): 5228–5235.
 3. [Estimating a Dirichlet distribution](http://research.microsoft.com/en-us/um/people/minka/papers/dirichlet/)
+4. [Hanna Wallach’s course note](http://people.cs.umass.edu/~cxl/cs691bm/lec08.html).
+5. [Chapter 2 of Hanna Wallach’s dissertation](http://dirichlet.net/pdf/wallach08structured.pdf).
