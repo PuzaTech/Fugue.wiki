@@ -11,6 +11,7 @@ Here, we list several major functionalities:
 
 LDA
 * Train and test using collapsed Gibbs sampling
+* Using "Estimate \theta" method for computing perplexity in test documents. [Section 5 of 6]
 * Slice sampling for hyper-parameter tuning ([FG-M-7](https://github.com/PuzaTech/Fugue/issues/57)) [4,5]
 * Optimization for hyper-parameter tuning ([FG-M-1](https://github.com/PuzaTech/Fugue/issues/2)) [3]
 
@@ -24,3 +25,4 @@ LDA
 3. [Estimating a Dirichlet distribution](http://research.microsoft.com/en-us/um/people/minka/papers/dirichlet/)
 4. [Hanna Wallach’s course note](http://people.cs.umass.edu/~cxl/cs691bm/lec08.html).
 5. [Chapter 2 of Hanna Wallach’s dissertation](http://dirichlet.net/pdf/wallach08structured.pdf).
+6. Hanna M. Wallach, Iain Murray, Ruslan Salakhutdinov, and David Mimno. 2009. **Evaluation methods for topic models**. In Proceedings of the 26th Annual International Conference on Machine Learning (ICML '09). 
