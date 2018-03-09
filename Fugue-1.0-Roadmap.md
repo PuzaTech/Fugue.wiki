@@ -2,7 +2,7 @@
 The first version of Fugue would generally support a full-fledged implementation of [latent Dirichlet allocation](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) (LDA) [1] by using collapsed Gibbs sampling [2] as the inference algorithm.
 
 # Release Date
-June, 2016.
+TBD.
 
 # Features
 Here, we list several major functionalities:
